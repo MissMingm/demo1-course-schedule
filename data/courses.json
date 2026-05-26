@@ -1,0 +1,211 @@
+[
+  {
+    "course_name": "电子器件和电路原型◆",
+    "teacher": "谢满德",
+    "classroom": "A201",
+    "campus": "下沙",
+    "day_of_week": 1,
+    "start_period": 3,
+    "end_period": 5,
+    "weeks": "1-3周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◇",
+    "teacher": "孙浩",
+    "classroom": "萨塞克斯402",
+    "campus": "下沙",
+    "day_of_week": 1,
+    "start_period": 6,
+    "end_period": 8,
+    "weeks": "4-5周,7-9周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◆",
+    "teacher": "刘巍",
+    "classroom": "A201",
+    "campus": "下沙",
+    "day_of_week": 1,
+    "start_period": 10,
+    "end_period": 12,
+    "weeks": "4-5周,7周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◆",
+    "teacher": "谢满德",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 2,
+    "start_period": 3,
+    "end_period": 5,
+    "weeks": "1-3周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "形势与政策(2)◆",
+    "teacher": "胡晓敏",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 2,
+    "start_period": 3,
+    "end_period": 5,
+    "weeks": "14-16周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "马克思主义基本原理◆",
+    "teacher": "蒋伟胜,石敏敏",
+    "classroom": "F118",
+    "campus": "下沙",
+    "day_of_week": 2,
+    "start_period": 6,
+    "end_period": 8,
+    "weeks": "1-16周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◇",
+    "teacher": "孙浩",
+    "classroom": "萨塞克斯402",
+    "campus": "下沙",
+    "day_of_week": 2,
+    "start_period": 10,
+    "end_period": 12,
+    "weeks": "6周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "工程数学1B◆",
+    "teacher": "徐静",
+    "classroom": "经济207",
+    "campus": "下沙",
+    "day_of_week": 3,
+    "start_period": 3,
+    "end_period": 5,
+    "weeks": "1-16周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◆",
+    "teacher": "刘巍",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 3,
+    "start_period": 6,
+    "end_period": 9,
+    "weeks": "4周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◇",
+    "teacher": "陈政印",
+    "classroom": "信电楼电路218",
+    "campus": "下沙",
+    "day_of_week": 3,
+    "start_period": 10,
+    "end_period": 12,
+    "weeks": "5-7周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◆",
+    "teacher": "谢满德",
+    "classroom": "A201",
+    "campus": "下沙",
+    "day_of_week": 4,
+    "start_period": 2,
+    "end_period": 5,
+    "weeks": "3周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◆",
+    "teacher": "刘巍",
+    "classroom": "A201",
+    "campus": "下沙",
+    "day_of_week": 4,
+    "start_period": 2,
+    "end_period": 5,
+    "weeks": "4-7周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◆",
+    "teacher": "谢满德",
+    "classroom": "A201",
+    "campus": "下沙",
+    "day_of_week": 4,
+    "start_period": 3,
+    "end_period": 5,
+    "weeks": "1-2周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "工程学术英语2◆",
+    "teacher": "阮芳娟",
+    "classroom": "C129",
+    "campus": "下沙",
+    "day_of_week": 4,
+    "start_period": 4,
+    "end_period": 5,
+    "weeks": "9周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◆",
+    "teacher": "刘巍",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 4,
+    "start_period": 6,
+    "end_period": 9,
+    "weeks": "4周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "工程学术英语2◆",
+    "teacher": "阮芳娟",
+    "classroom": "C203",
+    "campus": "下沙",
+    "day_of_week": 5,
+    "start_period": 4,
+    "end_period": 5,
+    "weeks": "1-4周,7-8周,10周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电子器件和电路原型◆",
+    "teacher": "谢满德",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 5,
+    "start_period": 6,
+    "end_period": 8,
+    "weeks": "1周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "电磁学和电机导论◆",
+    "teacher": "刘巍",
+    "classroom": "E101",
+    "campus": "下沙",
+    "day_of_week": 5,
+    "start_period": 6,
+    "end_period": 9,
+    "weeks": "4-7周",
+    "class_name": "AI通信2401"
+  },
+  {
+    "course_name": "工程学术英语2◆",
+    "teacher": "阮芳娟",
+    "classroom": "C203",
+    "campus": "下沙",
+    "day_of_week": 5,
+    "start_period": 10,
+    "end_period": 11,
+    "weeks": "11-12周",
+    "class_name": "AI通信2401"
+  }
+]
